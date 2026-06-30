@@ -1,0 +1,132 @@
+ID;Name;Lat;Lon;Region;Function;State;Type;Comments
+1;Nordholz (Germany);53.767;8.65;Europe;Vertical and Horizontal;Active;Commercial and  Government;DLR proposed, Already proposed emergency Horizontal place for the space shuttle
+2;Rockhampton (Australia);-23.38;150.47;Australia;Vertical and Horizontal;Active;Commercial and  Government;DLR proposed, Facilities would be built adjacent to the existing airport
+3;Cape Canaveral Space Force Station (USA);28.6;-80.6;North America;Vertical and Horizontal;Active;Commercial and  Government;DLR proposed, Highest number of commercial orbital launches from US
+4;Vandenberg Space Force Base (USA);34.632;-120.613;North America;Vertical and Horizontal;Active;Commercial and  Government;DLR proposed, Second most active US launch site mainly to support polar missions
+5;Wallops FF (USA);37.833;-75.483;North America;Vertical and Horizontal;Active;Commercial and  Government;DLR proposed, Mid-Atlantic launch site supporting sounding rocket campaigns, Smallsat and ISS cargo launch site co-located with WFF
+6;Noto Peninsula (Japan);37.29;136.96;Asia;Vertical and Horizontal;In development;Commercial;DLR proposed, Proposed launch pad near the Noto airport by DLR
+7;Shengsi Islands / Shanghai (China);30.72;122.45;Asia;Vertical and Horizontal;Proposed;Commercial;DLR proposed, Planeado por China para crecer commercial space flights, Zona de lanzamiento offshore cerca de Shanghai, Horizontal en Putuoshan Airport
+8;Kulasekarapattinam Spaceport, Tamil Nadu (India);8.73;77.7;Asia;Vertical and Horizontal;In development;Commercial and  Government;DLR proposed, Región del puerto espacial de Kulasekarapattinam en desarrollo
+9;Overberg District (South Africa);-34.6;20.3;Africa;Vertical and Horizontal;Active;Commercial and  Government;DLR proposed, Zona de pruebas de Overberg
+10;Campos dos Goytacazes (Brazil);-21.75;-41.32;South America;Vertical and Horizontal;Proposed;Commercial and  Government;DLR proposed, Sitio de lanzamiento costero propuesto
+11;Guiana Space Center (French Guiana);5.239;-52.768;South America;Vertical and Horizontal;Active;Commercial and  Government;DLR proposed, Europe's orbital launch site
+12;Colorado Air and Space Port (USA);39.78;-104.54;North America;Horizontal;Active;Government;Commercial suborbital site at airport inland no launches to date near Denver
+13;Saxa Vord Spaceport (UK);60.82;-0.78;Europe;Vertical;In development;Commercial;Northernmost UK spaceport
+14;Spaceport Cornwall (UK);50.44;-4.99;Europe;Vertical and Horizontal;In development;Commercial;Spaceport co-located at active airport
+15;Launch Site One - West Texas (USA);31.42;-104.75;North America;Vertical;Active;Commercial;Exclusive use Blue Origin launch site (West Texas Launch Site)
+16;Esrange Space Center (Sweden);67.89;21.1;Europe;Vertical;Active;Commercial;Sounding rocket site and future orbital site
+17;Mojave Air and Space Port (USA);35.06;-118.15;North America;Vertical and Horizontal;Active;Commercial;Commercial launch site at airport inland first airborne orbital launch in 2021
+18;Djibouti Spaceport (Djibouti);11.82;43.25;Africa;Vertical and Horizontal;In development;Commercial;In partnership with China
+19;Pacific Missile Range Facility (USA);22.02;-159.78;North America;Vertical and Horizontal;Active;Government;US Navy missile test site
+20;White Sands Missile Range (USA);32.94;-106.33;North America;Vertical and Horizontal;Active;Government;US Army missile test site
+21;Midland International Air and Space Port (USA);31.94;-102.2;North America;Vertical and Horizontal;Active;Commercial;Texas first suborbital commercial launch site
+22;Oklahoma Air and Space Port (USA);35.33;-99.2;North America;Vertical and Horizontal;Active;Commercial;Commercial suborbital site at airport inland no launches to date
+23;Houston Spaceport (USA);29.6;-95.16;North America;Vertical and Horizontal;Active;Commercial;Commercial suborbital site at airport near NASA Johnson Space Center
+24;Nevada Test and Training Range (USA);37.23;-114.8;North America;Vertical and Horizontal;Active;Government;Missile test range
+25;Huntsville International Air and Space Port (USA);34.64;-86.77;North America;Vertical and Horizontal;Active;Commercial;Reentry site for Dream Chaser
+26;McGregor Site (USA);31.39;-97.46;North America;Vertical;Active;Commercial;Exclusive use SpaceX test site
+27;Starbase (USA);25.99;-97.15;North America;Vertical;Active;Private;Exclusive use SpaceX launch site in Boca Chica
+28;Stargate Peru (Peru);-10.0;-76.0;South America;Vertical and Horizontal;In development;Commercial;Proposed site in Peru location to be determined in partnership with national space agency CONIDA
+29;Maine SpacePort Complex (USA);44.9;-68.0;North America;Vertical and Horizontal;In development;Commercial and  Government;Proposed orbital launch site
+30;Spaceport Camden (USA);30.93;-81.54;North America;Vertical;Proposed;Commercial;Georgia's new launch site
+31;Homestead ARB (USA);25.48;-80.38;North America;Horizontal;Active;Government;Proposed site near Miami
+32;Oviedo (Dominican Republic);17.8;-71.4;North America;Vertical and Horizontal;In development;Commercial;Proposed site in Dominican Republic
+33;Kennedy Space Center (USA);28.6;-80.6;North America;Vertical and Horizontal;Active;Commercial and  Government;Main site for US human spaceflight missions
+34;Fly Space Coast (USA);28.55;-80.6;North America;Horizontal;Active;Commercial and  Government;Florida's newest spaceport
+35;Alcantara Launch Center (Brazil);-2.31;-44.36;South America;Vertical and Horizontal;Active;Commercial and  Government;Active suborbital site with proposed orbital capability
+36;Barreira do Inferno Launch Center (Brazil);-5.92;-35.16;South America;Vertical;Active;Commercial and  Government;Sounding rocket and launch tracking center
+37;Punta Indio Space Center (Argentina);-35.27;-57.2;South America;Vertical and Horizontal;Active;Government;Suborbital launch site
+38;Malacara Spaceport (Argentina);-39.0;-61.0;South America;Vertical;In development;Commercial;Dedicated site for Adventura I vehicle (under construction)
+39;Manuel Belgrano Space Center (Argentina);-38.88;-61.93;South America;Vertical;In development;Government;Polar launch site for Tronador II (under construction)
+40;Spaceport Nova Scotia (Canada);45.3;-60.98;North America;Vertical;Active;Commercial;Proposed orbital launch site Canada's first
+41;Cecil Air and Spaceport (USA);30.21;-81.88;North America;Horizontal;Active;Commercial;Commercial suborbital launch site at airport
+42;Shiloh Spaceport (USA);28.75;-80.75;North America;Vertical;Inactive;Commercial;Proposed launch site north of Cape Canaveral
+43;Langanes Peninsula (Iceland);66.26;-14.88;Europe;Vertical;In development;Commercial;Proposed launch site
+44;Andoya Space Center (Norway);69.29;16.02;Europe;Vertical and Horizontal;Active;Commercial;Sounding rocket and orbital launch site
+45;El Arenosillo (Spain);37.09;-6.73;Europe;Vertical;Active;Commercial and  Government;Suborbital launch site and planned orbital site
+46;Azores - Santa Maria (Portugal);36.97;-25.17;Europe;Vertical and Horizontal;In development;Commercial;Proposed Portuguese site
+47;Canary Islands (Spain);27.73;-18.02;Europe;Vertical and Horizontal;Proposed;Commercial;Proposed Spanish site
+48;Grottaglie / Criptaliae Spaceport (Italy);40.51;17.39;Europe;Horizontal;Active;Commercial;Proposed spaceport located in Puglia Region
+49;Snowdonia Spaceport (UK);52.81;-4.12;Europe;Horizontal;Active;Commercial;Formerly active airport
+50;Campbeltown Spaceport (UK);55.43;-5.68;Europe;Horizontal;In development;Commercial;Former Machrihanish Airbase
+51;Prestwick Spaceport (UK);55.5;-4.59;Europe;Horizontal;Inactive;Commercial;Spaceport co-located at airport
+52;Spaceport-1 (UK);57.64;-7.49;Europe;Vertical;In development;Commercial;Suborbital site in Scolpaig N. Uist
+53;Southerland Spaceport (UK);58.5;-4.52;Europe;Vertical;Proposed;Commercial;Orbex-managed launch site (Sutherland County Scotland in CSIS)
+54;Plesetsk Cosmodrome (Russia);62.9;40.6;Europe/Asia;Vertical;Active;Government;Russia's primary launch site for missions to polar orbits
+55;Spaceport Sweden (Sweden);67.82;20.33;Europe;Vertical;Active;Commercial;Commercial suborbital site
+56;Kapustin Yar (Russia);48.57;45.81;Europe/Asia;Vertical;Active;Government;Government multi-use launch site (inactive per CSIS)
+57;Palmachim Airbase (Israel);31.88;34.68;Asia;Vertical and Horizontal;Active;Government;Government launch site - exclusively launches westward due to regional politics
+58;Jabal Hamzah Facility (Egypt);30.12;30.6;Africa;Vertical;Active;Government;Missile testing site
+59;Turkiye Spaceport (Somalia/Turkey);2.04;45.33;Africa;Vertical;In development;Commercial;Spaceport under development for government of TÃ¼rkiye
+60;Qom Space Center (Iran);35.23;53.92;Asia;Vertical;Active;Government;Government multi-use launch site
+61;Mura Spaceport (South Africa);34.5;20.2;Africa;Vertical;Proposed;Commercial;Proposed orbital and suborbital launch facility - coordinates unknown
+62;Dombarovsky Air Base / Yasny (Russia);50.8;59.84;Europe/Asia;Vertical;Active;Government;Military base and launch site of the Dnepr vehicle - Yasny Launch Base in CSIS
+63;Baikonur Cosmodrome (Kazakhstan);46.0;63.3;Asia;Vertical and Horizontal;Active;Commercial;Origin of the Sputnik and Yuri Gagarin missions - Russia's primary launch site
+64;Sary Shagan Missile Range (Kazakhstan);46.0;73.5;Asia;Vertical;Active;Government;Missile test site
+65;Korla Missile Test Complex (China);41.55;86.13;Asia;Vertical and Horizontal;Active;Government;Missile test site
+66;Chabahar (Iran);25.29;60.65;Asia;Vertical;In development;Commercial;Launch site under development
+67;Sonmiani Satellite Launch Center (Pakistan);25.2;66.75;Asia;Vertical;Active;Government;Government multi-use launch site
+68;Tilla Satellite Launch Center (Pakistan);33.4;73.3;Asia;Vertical;Active;Government;Missile test site
+69;Thumba Equatorial Rocket Launching Station (India);8.53;76.87;Asia;Vertical;Active;Commercial;Sounding rocket site
+70;Etlaq Space Launch Complex (Oman);18.0;56.0;Asia;Vertical;Active;Commercial;Launch site under development in Oman
+71;Satish Dhawan Space Center (India);13.72;80.23;Asia;Vertical;Active;Commercial;India's only orbital launch site a low-cost popular option for smallsat operators
+72;Semnan Space Center / Imam Khomeni (Iran);35.23;53.92;Asia;Vertical;Active;Commercial and  Government;Government multi-use launch site - Imam Khomeini Space Center in CSIS
+73;Integrated Test Range Launch Complex IV (India);21.43;87.01;Asia;Vertical;Active;Government;Sounding rocket site
+74;Spaceport Singapore (Singapore);1.35;103.81;Asia;Vertical and Horizontal;Proposed;Commercial;Proposed spaceport for suborbital missions
+75;Taiyuan Satellite Launch Center (China);38.85;111.6;Asia;Vertical;Active;Government;China's primary launch site for polar missions
+76;Shaanxi (China);34.26;108.9;Asia;Vertical and Horizontal;Active;Government;Proposed commercial spaceport
+77;Vostochny Cosmodrome (Russia);51.88;128.33;Europe/Asia;Vertical and Horizontal;In development;Commercial and  Government;Russia's newest launch site
+78;Tonghae Satellite Launching Ground (North Korea);40.85;129.66;Asia;Vertical;Active;Government;Missile test site
+79;Hokkaido Spaceport (Japan);42.5;143.44;Asia;Vertical and Horizontal;Active;Commercial;Sounding rocket site and proposed global site
+80;Ningbo / Xiangshan (China);29.47;121.87;Asia;Vertical;Proposed;Commercial;Planned commercial spaceport
+81;South China Sea (China);19.0;111.0;Asia;Vertical;Active;Commercial;Site for barges used as launch platforms
+82;Shimojishima (Japan);24.83;125.14;Asia;Horizontal;In development;Commercial;Proposed site on Okinawa
+83;Oriental Aerospace Port (China);34.0;121.0;Asia;Vertical;Active;Commercial;Site for barges used as launch platforms
+84;Yangjiang Satellite Launch Center (China);21.85;111.96;Asia;Vertical;Active;Commercial;Proposed commercial launch site
+85;Jiu Peng Air Base (Taiwan);22.12;120.89;Asia;Vertical;Active;Government;Missile test site
+86;Wenchang Satellite Launch Center (China);19.61;110.95;Asia;Vertical;Active;Commercial;China's newest launch site - open to public on Hainan Island
+87;Xichang Satellite Launch Center (China);28.3;102.0;Asia;Vertical;Active;Government;China's primary site for GEO missions
+88;Morotai Island (Indonesia);2.33;128.3;Asia;Vertical and Horizontal;Proposed;Commercial;Proposed orbital launch site
+89;LAPAN Spaceport Biak Island (Indonesia);-1.17;136.06;Asia;Vertical and Horizontal;Proposed;Commercial;Proposed orbital launch site
+90;Stasiun Peluncuran Roket (Indonesia);-7.64;107.68;Asia;Vertical;Active;Government;Sounding rocket site
+91;Space Center Australia (Australia);-12.25;141.73;Australia;Vertical and Horizontal;In development;Commercial;Proposed site on Cape York Peninsula
+92;Bowen Orbital Spaceport (Australia);-19.98;148.08;Australia;Vertical;Active;Commercial;New orbital launch site on Australia's east coast
+93;Toowoomba Wellcamp Airport (Australia);-27.55;151.79;Australia;Horizontal;Active;Commercial;Proposed for air-launched missions
+94;Koonibba Test Range (Australia);-31.93;133.41;Australia;Vertical;Active;Commercial;Australia's newest active orbital site
+95;Woomera Range Complex (Australia);-30.95;136.53;Australia;Vertical and Horizontal;Active;Government;Missile test site - noted as INACTIVE in CSIS for orbital
+96;Western Australia Spaceport (Australia);-34.0;115.0;Australia;Vertical and Horizontal;In development;Commercial;Proposed orbital launch site along Australia's southwestern coast
+97;Arnhem Space Center (Australia);-12.38;136.81;Australia;Vertical;Inactive;Commercial;Site for suborbital and small orbital launches
+98;Whalers Way Orbital Launch Complex (Australia);-34.93;135.65;Australia;Vertical;In development;Commercial;Proposed orbital launch site along Australia's southern coast
+99;Rocket Lab Launch Complex 1 - Mahia (New Zealand);-39.26;177.86;Oceania;Vertical;Active;Commercial;US-based Rocket Lab orbital launch site
+100;Tawhaki (New Zealand);-43.83;172.58;Oceania;Vertical and Horizontal;Active;Commercial;Proposed site at Kaitorete Spit
+101;Jiuquan Satellite Launch Center (China);41.0;100.3;Asia;Vertical;Active;Commercial;China's primary launch site for national security and human spaceflight missions
+102;Sohae Satellite Launching Station (North Korea);39.66;124.7;Asia;Vertical;Active;Government;Government multi-use launch site
+103;Minamisoma (Japan);37.64;141.02;Asia;Vertical;Inactive;Commercial;Proposed launch site, considered inactive as runway is very short
+104;Anheung Missile Range (South Korea);36.67;126.13;Asia;Vertical;Active;Government;Missile test site
+105;Naro Space Center (South Korea);34.43;127.53;Asia;Vertical;Active;Commercial;South Korea's orbital launch site
+106;Spaceport Kii (Japan);33.56;135.88;Asia;Vertical;Active;Commercial;Japan's first private site
+107;Oita Airport (Japan);33.48;131.73;Asia;Horizontal;In development;Commercial;Horizontal launch site
+108;Uchinoura Space Center (Japan);31.25;131.08;Asia;Vertical;Active;Commercial;Japan's primary launch site for small launch vehicles
+109;Tanegashima Space Center (Japan);30.4;130.97;Asia;Vertical;Active;Commercial;Japan's busiest orbital launch site
+110;Ronald Reagan Ballistic Missile Defense Test Site (USA);8.72;167.73;Oceania;Vertical;Active;Government;US Army missile test site
+111;Broglio / Omega Space Center (Kenya/Italy);-2.94;40.21;Africa;Vertical;In development;Commercial and  Government;Italian-owned offshore spaceport near Kenya - INACTIVE per CSIS
+112;Shahroud Missile Test Site (Iran);36.2;55.33;Asia;Vertical;Active;Government;Islamic Revolutionary Guard Corps (IRGC)
+113;Pacific Spaceport Complex - Alaska (USA);57.43;-152.34;North America;Vertical;Active;Commercial;Active orbital launch site on Kodiak Island Alaska
+114;Spaceport America (USA);32.99;-106.97;North America;Vertical and Horizontal;Active;Commercial;New Mexico's FAA-licensed commercial launch site - primary site for Virgin Galactic suborbital
+115;Hammaguir Test Centre (Algeria);30.9;-3.1;Africa;Vertical;Inactive;Commercial;France's first spaceport in Algeria - INACTIVE since 1967
+116;Svobodny Cosmodrome (Russia);51.7;128.1;Europe/Asia;Vertical;Inactive;Government;Russia's second-newest cosmodrome - INACTIVE replaced by Vostochny
+117;Antonio B. Won Pat International Airport (Guam USA);13.48;144.8;Oceania;Horizontal;Active;Commercial;Proposed FAA-licensed commercial launch site
+118;Christmas Island (Australia);-10.49;105.64;Australia;Vertical;Inactive;Commercial;Proposed Australian launch site - equatorial access
+119;Hawaii Air and Space Port / Pacific Spaceport Complex - Hawaii (USA);21.98;-159.34;North America;Horizontal;Proposed;Commercial;Proposed FAA-licensed commercial launch site on Kauai
+120;Pacific Spaceport Complex - Saipan (USA);15.12;145.73;Oceania;Vertical;Proposed;Commercial and  Government;Proposed FAA-licensed commercial launch site on Saipan CNMI
+121;Paso Robles (USA);35.67;-120.63;North America;Horizontal;Active;Commercial;Proposed suborbital site
+122;Poker Flat Research Range (USA);65.13;-147.47;North America;Vertical;Active;Government;University-run sounding rocket site
+123;Atria Spaceport (Uruguay);-34.08;-53.85;South America;Vertical;Proposed;Commercial;-
+124;Brownsville South Padre Island (USA);25.95;-97.29;North America;Horizontal;In development;Commercial;-
+125;Montana Spaceport & Test Range;46.34;-104.26;North America;Vertical;In development;Commercial;-
+126;Puerto Rico Spaceport 5G Zone;18.25;-65.62;South America;Vertical and Horizontal;Proposed;Commercial;-
+127;Seagate Space;-38.24;147.15;Australia;Vertical;Proposed;Commercial;-
+128;Sierra Vista Spaceport;31.58;-110.33;North America;Horizontal;In development;Commercial and  Government;-
+129;Utah Spaceport (47G);40.75;-114.03;North America;Horizontal;Proposed;Commercial;-
+130;Waco Spaceport;31.58;-97.24;North America;Horizontal;In development;Commercial;-
+131;YUMA Spaceport;32.51;-114.56;North America;Horizontal;Active;Commercial and  Government;-

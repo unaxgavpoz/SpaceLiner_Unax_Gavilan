@@ -1,0 +1,29 @@
+# Virtual environment
+.venv/
+venv/
+
+# PyInstaller output
+build/
+dist/
+App/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Raster cache (regenerated on first run)
+*.tif.ds*
+*.npy.meta
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Big raster files
+Database/GHS_POP_E2030_GLOBE_R2023A_4326_30ss_V1_0.tif

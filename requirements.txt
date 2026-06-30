@@ -1,0 +1,28 @@
+# ==========================================================================
+# SpaceLiner Mission Designer - Runtime dependencies (desktop app)
+# ==========================================================================
+# These are the packages required to RUN the application
+# (Code/desktop_spaceliner.py) and its active backend
+# (Code/route_generator_spaceliner.py, Code/ground_validation.py).
+#
+# Install with:   pip install -r requirements.txt
+# --------------------------------------------------------------------------
+
+# --- GUI / web rendering ---
+PySide6            # Qt6 desktop GUI + embedded Chromium (QWebEngineView)
+folium             # 2D Leaflet maps rendered inside the app
+plotly             # 3D globe + telemetry dashboards (interactive HTML)
+
+# --- Scientific / numerical core ---
+numpy
+pandas
+scipy              # scipy.ndimage (trajectory smoothing) + scipy.stats. REQUIRED.
+matplotlib         # imported transitively via ground_validation at load time
+
+# --- Geospatial ---
+pyproj             # WGS84 geodesic distances / azimuths (Geod)
+rasterio           # reads the GHS-POP population raster (.tif)
+shapely            # geometry support used by the geospatial stack
+
+# --- Packaging (only needed to build the .exe) ---
+pyinstaller
